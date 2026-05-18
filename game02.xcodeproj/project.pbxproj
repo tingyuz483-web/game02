@@ -10,9 +10,30 @@
 		4B2417C62FBB09CC001DF715 /* game02.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = game02.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4B2417E32FBB0EBD001DF715 /* Exceptions for "game02" folder in "game02" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/GameState.swift,
+				Models/Obstacle.swift,
+				Models/Player.swift,
+				ViewModels/GameViewModel.swift,
+				Views/GameControlView.swift,
+				Views/GameView.swift,
+				Views/ObstacleView.swift,
+				Views/PlayerView.swift,
+				Views/ScoreView.swift,
+			);
+			target = 4B2417C52FBB09CC001DF715 /* game02 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4B2417C82FBB09CC001DF715 /* game02 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4B2417E32FBB0EBD001DF715 /* Exceptions for "game02" folder in "game02" target */,
+			);
 			path = game02;
 			sourceTree = "<group>";
 		};
@@ -34,6 +55,9 @@
 			children = (
 				4B2417C82FBB09CC001DF715 /* game02 */,
 				4B2417C72FBB09CC001DF715 /* Products */,
+				4B2417D42FBB0E09001DF715 /* Models */,
+				4B2417D52FBB0E09001DF715 /* ViewModels */,
+				4B2417D62FBB0E09001DF715 /* Views */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +67,27 @@
 				4B2417C62FBB09CC001DF715 /* game02.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4B2417D42FBB0E09001DF715 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4B2417D52FBB0E09001DF715 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4B2417D62FBB0E09001DF715 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
